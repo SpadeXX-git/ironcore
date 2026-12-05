@@ -6,6 +6,7 @@ body {
     background-repeat: no-repeat;
     background-size: cover;
     background-attachment: scroll;
+    min-height: 100vh;
 }
 
 p {
@@ -276,7 +277,7 @@ h5 {
     border-radius: 20px;
 }
 
-.time{
+.time {
     display: flex;
     gap: 20px;
 }
